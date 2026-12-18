@@ -10,7 +10,7 @@
 
 ## Sobre mí
 
-Soy Ingeniero en Sistemas Computacionales con más de 3 años de experiencia desarrollando **aplicaciones móviles** (Android, iOS, Flutter), **sistemas web y de escritorio** (C#/.NET, PHP, Apps Script) y **automatizaciones**, en entornos industriales, agrícolas, de salud y servicios.
+Soy Ingeniero en Sistemas Computacionales con más de 3 años de experiencia desarrollando **aplicaciones móviles** (Android, iOS), **sistemas web y de escritorio** (C#/.NET, PHP, Apps Script) y **automatizaciones**, en entornos industriales, agrícolas, de salud y servicios.
 
 He participado en todo el ciclo de desarrollo: requerimientos, desarrollo, pruebas, publicación en Play Store y App Store, mantenimiento y documentación técnica y de usuario.
 
@@ -37,9 +37,9 @@ Estos proyectos son de código privado; puedo explicar su arquitectura y resulta
 
 - **App Android (Kotlin) para lectoras Datalogic.** Funciona como poka-yoke: valida por escaneo el etiquetado del producto terminado antes del embarque, con un diseño reutilizable en otros procesos.
 - **Programas en C# para impresoras Intermec y Honeywell.** Imprimen las etiquetas de las piezas producidas directamente desde la impresora, sin equipo externo. Sin ellos no se puede etiquetar la producción.
-- **Service Desk con IA (Gemini).** Atiende incidentes de nivel 1 y canaliza cada solicitud al técnico según su contenido. Gestiona 40–50 solicitudes al mes y ayuda a resolver cerca de la mitad.
+- **Service Desk con IA (Gemini).** Atiende incidentes de nivel 1 y canaliza cada solicitud al técnico según su contenido. Gestiona 40–50 solicitudes al mes y ayuda a resolver cerca de un tercio de nivel 1.
 - **Seguimiento de cumplimiento TISAX (VDA ISA 6.0)** en Apps Script, y participación en los procedimientos de gestión del desarrollo y adquisición de software.
-- **Plataformas web para consultorios médicos** (en uso por 3 doctores) y **sistemas de gestión** para un hospital y un restaurante.
+- **Plataformas web para consultorios médicos** y **sistemas de gestión** para un hospital y un restaurante.
 
 ## Trayectoria
 
