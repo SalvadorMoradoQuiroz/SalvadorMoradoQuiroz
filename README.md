@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/salvador-morado-quiroz-087880227/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-1F3A5F?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/salvador-morado-quiroz/"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-1F3A5F?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:salvadormorado2000@gmail.com"><img src="https://img.shields.io/badge/Correo-salvadormorado2000%40gmail.com-1F3A5F?style=for-the-badge" alt="Correo"></a>
   <img src="https://img.shields.io/badge/Trabajo%20remoto-Disponible-2EA97A?style=for-the-badge" alt="Disponible para trabajo remoto">
 </p>
