@@ -59,4 +59,4 @@ Estos proyectos son de código privado; puedo explicar su arquitectura y resulta
 
 ## Contacto
 
-Escríbeme a [salvadormorado2000@gmail.com](mailto:salvadormorado2000@gmail.com) o conectemos en [LinkedIn](https://www.linkedin.com/in/salvador-morado-quiroz-087880227/).
+Escríbeme a [salvadormorado2000@gmail.com](mailto:salvadormorado2000@gmail.com) o conectemos en [LinkedIn](https://www.linkedin.com/in/salvador-morado-quiroz/).
